@@ -1,0 +1,30 @@
+@media(max-width:800px){
+ #login{padding:12px}
+ article{grid-template-columns:1fr;max-width:450px}
+ .art{padding:20px;min-height:190px}
+ .art p{font-size:13px}
+ .form{padding:20px}
+ #app{display:flex;flex-direction:column-reverse}
+ aside{padding:0;border:0;border-top:1px solid var(--line);flex:none}
+ aside .brand,#friends,#me{display:none}
+ nav{margin:0;padding:6px 6px max(6px,env(safe-area-inset-bottom));display:flex;gap:0}
+ nav button{flex:1;flex-direction:column;gap:4px;font-size:12px;padding:8px 2px}
+ main{flex:1}
+ header{gap:7px;padding:10px 4%}
+ header h2{font-size:17px}
+ header button{padding:8px}
+ #people{display:flex;margin-left:auto}
+ #exit{margin:0;padding-right:0}
+ #view{padding:14px 4%}
+ .banner{min-height:112px;padding:16px}
+ .line{font-size:14px;gap:10px}
+ .avatar{width:34px;height:34px;font-size:20px}
+ #send{margin:6px 3% 10px;padding:4px}
+ input{font-size:16px}
+ .cards{grid-template-columns:1fr}
+ .gameArt{height:116px}
+ .row{padding:14px 0;font-size:13px;grid-template-columns:7% 1fr repeat(3,18%)}
+ .row .avatar{display:none}
+ .heading{font-size:11px}
+}
+@media(max-width:400px){header{gap:3px}header h2{font-size:15px}.badge{padding:3px;font-size:10px}#people{padding:5px}}

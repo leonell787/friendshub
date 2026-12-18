@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FriendsHub · Своя компания</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/mobile.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="js/config.js"></script>
+<script defer src="js/app.js"></script><link rel="stylesheet" href="css/games.css"><script defer src="js/games.js"></script><script defer src="js/snake.js"></script></head>
+<body>
+<section id="login">
+ <article><div class="art"><div class="brand"></div><h1>Своя компания</h1><p>Общий чат, игры и дружеские рекорды</p></div>
+ <div class="form"><div class="tabs"><button class="active" id="inTab">Вход</button><button id="upTab">Регистрация</button></div>
+ <form id="auth" autocomplete="off">
+ <label>Логин<input id="username" autocomplete="username" required maxlength="24" pattern="[a-zA-Z0-9_]{3,24}" title="От 3 до 24 латинских букв, цифр или знаков _" placeholder="Например, alex"></label>
+ <label>Пароль<input id="password" required type="password" minlength="8" placeholder="От 8 символов" autocomplete="current-password"></label>
+ <fieldset hidden disabled><label>Код приглашения<input id="invite" required placeholder="Код от друга"></label>
+ <label>Никнейм<input id="nickname" minlength="2" maxlength="24" required placeholder="Как тебя называть?"></label>
+ <div class="avatars"></div></fieldset>
+ <button class="primary" disabled id="submit">Войти</button></form>
+ <p role="status" id="status">Подключение…</p>
+ <small>Регистрация по приглашению. Сохрани логин и пароль — восстановление по почте недоступно.</small></div></article>
+</section>
+<div id="app" hidden>
+<aside><div class="brand"></div><nav></nav><section id="friends"></section><button id="me"></button></aside>
+<main><header><h2></h2><span class="badge">Связь…</span><button id="people" aria-label="Список друзей"></button><button id="exit">Выйти</button></header>
+<div id="notice" role="status" hidden></div><div id="view"></div>
+<form id="send" hidden><div id="emoji" hidden></div><button type="button" aria-label="Эмодзи" id="smile"></button><input id="message" maxlength="2000" autocomplete="off" placeholder="Написать сообщение…" aria-label="Сообщение"><button class="primary" aria-label="Отправить" id="arrow"></button></form>
+</main></div>
+<dialog><button id="close" aria-label="Закрыть">×</button><div id="details"></div></dialog>
+</body></html>
