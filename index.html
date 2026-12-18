@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/mobile.css">
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script defer src="js/config.js"></script>
-<script defer src="js/app.js"></script><link rel="stylesheet" href="css/games.css"><script defer src="js/games.js"></script><script defer src="js/snake.js"></script></head>
+<script defer src="js/app.js"></script><link rel="stylesheet" href="css/games.css"><script defer src="js/games.js"></script><script defer src="js/snake.js"></script><link rel="stylesheet" href="css/calls.css"><script defer src="js/calls.js"></script></head>
 <body>
 <section id="login">
  <article><div class="art"><div class="brand"></div><h1>Своя компания</h1><p>Общий чат, игры и дружеские рекорды</p></div>
@@ -22,9 +22,9 @@
 </section>
 <div id="app" hidden>
 <aside><div class="brand"></div><nav></nav><section id="friends"></section><button id="me"></button></aside>
-<main><header><h2></h2><span class="badge">Связь…</span><button id="people" aria-label="Список друзей"></button><button id="exit">Выйти</button></header>
+<main><header><h2></h2><span class="badge">Связь…</span><button id="phone" aria-label="Групповой звонок">☎ <span>Звонок</span></button><button id="people" aria-label="Список друзей"></button><button id="exit">Выйти</button></header>
 <div id="notice" role="status" hidden></div><div id="view"></div>
 <form id="send" hidden><div id="emoji" hidden></div><button type="button" aria-label="Эмодзи" id="smile"></button><input id="message" maxlength="2000" autocomplete="off" placeholder="Написать сообщение…" aria-label="Сообщение"><button class="primary" aria-label="Отправить" id="arrow"></button></form>
 </main></div>
 <dialog><button id="close" aria-label="Закрыть">×</button><div id="details"></div></dialog>
-</body></html>
+<section id="conference" hidden><div class="callbar"><strong id="callTitle">Своя компания</strong><button id="inviteCall">Позвать всех</button><button id="collapse">Свернуть</button><button id="hangup">Закрыть</button></div><div id="daily"></div></section><section id="incoming" hidden><strong id="caller"></strong><button id="accept">Принять</button><button id="decline">Отклонить</button></section></body></html>

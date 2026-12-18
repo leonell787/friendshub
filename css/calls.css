@@ -1,0 +1,24 @@
+#phone{background:#363156;color:#ece3ff;padding:9px 13px;gap:6px}
+#phone.live,#accept{background:#19654e;color:#fff}
+#conference,#incoming{position:fixed;z-index:8;inset:4vh 4vw;background:#191927;border:1px solid #55497b;border-radius:20px;box-shadow:0 12px 70px #0009;display:flex;flex-direction:column;overflow:hidden}
+.callbar{display:flex;align-items:center;padding:8px;gap:4px;flex-wrap:wrap}
+.callbar strong{margin:0 auto 0 8px}
+.callbar button,#incoming button{font-size:14px;padding:10px}
+#hangup{background:#89384e}
+#daily{flex:1;min-height:0;display:grid;place-items:center;text-align:center}
+#daily iframe{border:none;width:100%;height:100%}
+#conference.fold{inset:auto 16px 98px auto;width:230px;height:150px;display:block}
+.fold #daily{height:100px}
+.fold #inviteCall,.fold strong{display:none}
+#incoming{inset:86px 10px auto auto;max-width:min(94vw,360px);padding:16px;flex-flow:row wrap;gap:8px;overflow-wrap:anywhere;z-index:9}
+#caller{width:100%}
+@media(max-width:800px){
+ #phone span{display:none}
+ #phone{padding:7px 10px}
+ #conference{inset:0;border-radius:0}
+ .callbar strong{width:100%}
+ #conference.fold{inset:64px 8px auto auto;width:192px;height:45px;border-radius:12px}
+ .fold .callbar{padding:1px}
+ .fold #daily{visibility:hidden}
+}
+@media(max-width:420px){header .badge{display:none}}
